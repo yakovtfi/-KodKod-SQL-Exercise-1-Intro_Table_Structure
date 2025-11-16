@@ -1,0 +1,42 @@
+1) 122
+
+2)SELECT `employeeNumber`, `lastName` FROM `employees` WHERE 1   (23)
+
+
+3)SELECT `employeeNumber`,  `firstName`, `jobTitle` FROM `employees` WHERE 1
+
+
+4)SELECT `employeeNumber`,  `firstName`, `jobTitle` FROM `employees` WHERE 1 (110)
+
+
+5)SELECT `officeCode` FROM `offices` WHERE 1 (7)
+
+
+6)SELECT * FROM `orders` WHERE 1
+
+
+7)SELECT `customerNumber` FROM `payments` WHERE 1
+
+
+8)SELECT `orderNumber`, `orderDate` FROM `orders` WHERE 1
+
+
+9)SELECT `productLine`, `textDescription`, `htmlDescription`, `image` FROM `productlines` WHERE 1
+
+
+10)SELECT  `checkNumber`,`amount` FROM `payments` WHERE 1
+
+
+11)SELECT  `quantityOrdered`, `priceEach` FROM `orderdetails` WHERE 1
+
+
+12)SELECT `productCode`, `productName`, `productLine`, `productScale`, `productVendor`, `productDescription`, `quantityInStock`, `buyPrice`, `MSRP` FROM `products` WHERE 1
+
+
+13)SELECT `productLine` FROM `productlines` WHERE 1
+
+
+14)SELECT `phone` FROM `offices` WHERE 1
+
+
+15)SELECT `customerName`, `contactLastName`, `contactFirstName` FROM `customers` WHERE 1
